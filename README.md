@@ -137,7 +137,7 @@ fmt.Println(err) // invalid email address: "not-an-email@gmailcom"
 
 This library is used in production by [Bobadilla Tech](https://bobadilla.tech)
 clients and powers the email normalization endpoint of the
-[Requiem API](https://requiems.xyz/apis/email-normalize). It is a core component
+[Requiems API](https://requiemsapi.com/en/apis/email-normalize). It is a core component
 of our backend email handling infrastructure.
 
 ## Supported providers
